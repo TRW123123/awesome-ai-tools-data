@@ -1,5 +1,5 @@
 name: "n0brains"
-description: "Crypto intelligence with a live, auditable per-signal-type"
+description: "Crypto market data for AI agents, paid per call over x402 on Base: 18 calls from $0.005 to $0.03 in USDC, no account needed. Signals, trader positioning, liquidation maps, support and resistance, macro and a check of a planned trade. The public record at /proof shows failed signal types too. Also an MCP server with 53 tools. Analytical content, not financial advice."
 source_url: "https://n0brains.com/"
 featured: false
 category:
@@ -8,5 +8,5 @@ tags:
   - "api"
 collection: "models-infrastructure"
 icon_url: "https://icons.duckduckgo.com/ip3/n0brains.com.ico"
-markdown: "## Overview\r\n\r\nn0brains provides crypto intelligence with auditable per-signal-type win-rates, accessible via 6 pay-per-call x402 endpoints on Base.\r\n\r\n## Features\r\n\r\n- Live auditable per-signal-type win-rate at /proof\r\n- Forward returns vs BTC with 95% CI\r\n- Underperforming signal types demoted in the open\r\n- 6 pay-per-call x402 endpoints on Base:\r\n  - Signals\r\n  - Rotation\r\n  - Correlation\r\n  - DEX liquidation map\r\n  - S/R levels\r\n  - Macro\r\n- $0.005/signal USDC\r\n- No account required\r\n- MCP server with 23 tools\r\n- pip install n0brains-cli\r\n- x402 discovery at api.n0brains.com/.well-known/x402.json\r\n\r\n## Pricing\r\n\r\n- $0.005 per signal USDC on Base\r\n\r\n## Deployment\r\n\r\nCloud-hosted on Base mainnet via x402 payment rail.\n"
-updated_at: "2026-12-07 19:52"
+markdown: "## Overview\n\nn0brains gives AI agents measured crypto market data. Calls are paid one by one over x402 on Base, or read with a key through a REST API and an MCP server. It places no orders.\n\n## Features\n\n- 18 pay-per-call x402 endpoints on Base, no account required, among them:\n  - Signals\n  - Trader positioning\n  - Liquidation map\n  - Support and resistance levels\n  - Correlation and rotation\n  - Market regime, liquidity and capital flows\n  - Macro and the economic calendar\n  - Check of a planned trade\n- Public record of every signal type at n0brains.com/proof, the failed ones included\n- MCP server with 53 tools at api.n0brains.com/mcp/\n- x402 discovery at api.n0brains.com/.well-known/x402\n\n## Pricing\n\n- $0.005 to $0.03 per call in USDC on Base\n- Free key with limits, and a Pro plan: n0brains.com/pricing\n\n## Deployment\n\nHosted service. Nothing to install. Analytical content, not financial advice.\n"
+updated_at: "2026-12-24 23:00"
