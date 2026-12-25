@@ -1,26 +1,24 @@
 ## Overview
 
-MartLLM is a hosted API marketplace: one endpoint and one key reach 1,443 chat, image, video, speech and music models, and each call is routed to a third-party provider and billed at that provider's price from a prepaid balance. Requests use the OpenAI or Anthropic wire formats, so an existing client works by changing the base URL, and per-key spend limits and per-minute rate limits cap what a key can do.
-
-An MCP server exposes the catalog to agents, with a quote tool that prices one exact generation (model, duration, resolution, image count) as a dry run before anything is generated or charged.
+MartLLM is a hosted marketplace for AI models, formerly called UberLLM. One key reaches more than 1,300 chat, image, video, speech and music models, and independent sellers and partner providers serve the calls. Requests use the OpenAI or Anthropic format, so an existing client works by changing the base URL.
 
 ## Features
 
-- OpenAI and Anthropic wire formats
-- One key for every model in the catalog
-- MCP server with model lookup, list and quote tools, plus a keyless public read-only layer
-- Quote an exact request before it runs
-- Per-key spend limits and per-minute rate limits
-- Prepaid balance billing
+- OpenAI and Anthropic request formats
+- MCP server with tools to look up, list and quote models
+- Price quote for a request before it runs
+- Spend limits per key
+- Browsing and quotes without a key
 
 ## Pricing Model
 
-Prepaid balance billing, per call, from a $5 top-up. No free tier; a failed request costs nothing.
+Calls are paid from a prepaid balance, from a $5 top-up. Adding credit costs 5.5% plus $0.50, less at higher account ranks. There is no free tier, and failed requests are not billed.
 
 ## Licensing
 
 Proprietary
 
-## Official Website
+## Links
 
-https://martllm.com/docs/quickstart
+- Website: <https://martllm.com/>
+- Documentation: <https://martllm.com/docs/quickstart>
