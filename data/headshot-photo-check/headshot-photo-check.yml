@@ -1,0 +1,12 @@
+name: "Headshot Photo Check"
+description: "Headshot Photo Check is a free hosted MCP server that runs technical checks (dimensions, crop, quality) on application and profile photos and returns recommendations."
+source_url: "https://github.com/TRW123123/bewerbungsfoto-check-mcp"
+featured: false
+category:
+  - "avatar-generators"
+tags:
+  - "api"
+  - "free-plan"
+collection: "image"
+markdown: "## Overview\n\nHeadshot Photo Check is a hosted remote MCP server that runs technical checks on one application or profile photo given by URL or base64: dimensions, crop and image quality. It returns recommendations for fixing the photo. It does not do face recognition or judge personal attributes.\n\n## Pricing\n\nFree, with no account or API key. Source code is MIT-licensed.\n\n## Links\n\n- MCP endpoint (Streamable HTTP): <https://mcp.profilfoto-ki.de/mcp>\n- Source: <https://github.com/TRW123123/bewerbungsfoto-check-mcp>\n- Official MCP Registry: `de.profilfoto-ki/headshot-check`\n\nListed under Avatars & Headshots.\n"
+updated_at: "2026-12-24 15:00"
