@@ -1,10 +1,10 @@
 ## Overview
 
-ReadHandwriting transcribes batches of 10–100 handwritten pages and scanned PDFs into one editable Word (.docx) document with side-by-side `[unclear]` proofreading markers. PDF rendering and .docx assembly run locally; OCR runs on cloud vision APIs with 24-hour auto-deletion of edge storage (upstream abuse logs up to 30 days).
+ReadHandwriting transcribes photos and scanned PDFs of handwriting, up to 100 pages per PDF on a desktop, into one editable Word (.docx) document. Doubtful words get an `[unclear]` mark and can be checked next to the original scan. PDF splitting and the Word export run in the browser. The recognition runs on cloud vision models; uploaded page images are deleted after 24 hours, and model providers may keep abuse logs for up to 30 days. Its terms do not allow sensitive medical, legal, tax or financial records.
 
 ## Pricing
 
-1 free page/day with no signup (includes .docx/.txt export) + 3-page interactive demo. Optional $9.90 USD one-time pack for 100 non-expiring page credits (no subscription; +50 bonus pages for first-time buyers through Dec 31, 2026; 14-day unused refund; account required for purchases).
+One page a day is free without signup, including the .docx and .txt export. A pack of 100 page credits costs $9.90 once and does not expire. Unused credits can be refunded within 14 days. Buying a pack needs an account.
 
 ## Links
 
