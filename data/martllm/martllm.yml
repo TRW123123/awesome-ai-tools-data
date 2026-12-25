@@ -1,0 +1,15 @@
+name: "MartLLM"
+description: "Hosted API marketplace putting 1,443 chat, image, video, speech and music models behind one OpenAI- or Anthropic-shaped endpoint and one key, with an MCP server and a quote tool that prices one exact request before it runs. Prepaid balance, per-key spend limits. Proprietary product."
+source_url: "https://martllm.com/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llm-gateways"
+  - "text-to-image"
+  - "text-to-video"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/martllm.com.ico"
+markdown: "## Overview\n\nMartLLM is a hosted API marketplace: one endpoint and one key reach 1,443 chat, image, video, speech and music models, and each call is routed to a third-party provider and billed at that provider's price from a prepaid balance. Requests use the OpenAI or Anthropic wire formats, so an existing client works by changing the base URL, and per-key spend limits and per-minute rate limits cap what a key can do.\n\nAn MCP server exposes the catalog to agents, with a quote tool that prices one exact generation (model, duration, resolution, image count) as a dry run before anything is generated or charged.\n\n## Features\n\n- OpenAI and Anthropic wire formats\n- One key for every model in the catalog\n- MCP server with model lookup, list and quote tools, plus a keyless public read-only layer\n- Quote an exact request before it runs\n- Per-key spend limits and per-minute rate limits\n- Prepaid balance billing\n\n## Pricing Model\n\nPrepaid balance billing, per call, from a $5 top-up. No free tier; a failed request costs nothing.\n\n## Licensing\n\nProprietary\n\n## Official Website\n\nhttps://martllm.com/docs/quickstart"
+updated_at: "2026-12-25 03:20"
