@@ -1,0 +1,11 @@
+name: "KI-Lebenslauf"
+description: "KI-Lebenslauf drafts a German job application from an existing CV, and each sentence links to the place in the CV it is based on. The first application is free, then from 9.90 EUR one-time."
+source_url: "https://ki-lebenslauf.de"
+featured: false
+category:
+  - "resumes-cover-letters"
+tags:
+  - "free-plan"
+collection: "business-finance"
+markdown: "## Overview\n\nKI-Lebenslauf is a German-language web service that drafts a job application (CV and cover letter) for a specific position from the applicant's existing CV. Each generated sentence shows the passage in the CV it is based on, so the applicant can check it. Nothing is sent without the applicant.\n\n## Pricing\n\nThe first application is free without a card. After that, packages start at 9.90 EUR as a one-time payment, with no subscription.\n\n## Links\n\n- Website: <https://ki-lebenslauf.de>\n"
+updated_at: "2026-12-25 17:45"
