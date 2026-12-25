@@ -1,0 +1,13 @@
+name: "Kling-45.com"
+description: "Kling-45.com is an independent site for making AI videos with the Kling 4.5 preview, Kling 4.0 and HappyWan models. It is not run by Kuaishou, the maker of Kling. Credit packs start at $4.99."
+source_url: "https://kling-45.com/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/kling-45.com.ico"
+markdown: "## Overview\n\nKling-45.com makes videos in the browser from a prompt or an image. Users pick the Kling 4.5 preview, Kling 4.0 or HappyWan, then the length and aspect ratio. Clips on the Kling 4.5 preview run from 3 to 45 seconds, as a 480p draft or in 1080p. The site says it is independent and not affiliated with Kuaishou Technology.\n\n## Pricing\n\nOne-time packs start at $4.99 for 200 credits that stay valid for 365 days. Monthly plans start at $12 for 600 credits. Kling 4.5 costs 10 credits per second at 480p and 20 at 1080p, and credits for a failed render are refunded.\n\n## Links\n\n- Website: <https://kling-45.com/>\n- Pricing: <https://kling-45.com/pricing>\n"
+updated_at: "2026-12-25 08:09"
