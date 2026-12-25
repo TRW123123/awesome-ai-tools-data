@@ -1,0 +1,13 @@
+name: "AIVD.ai"
+description: "AIVD.ai makes videos and images with models from several companies, among them Kling, Seedance, Veo and Wan, on one credit balance. Credit packs start at $4.90 and there is no auto-renewal."
+source_url: "https://aivd.ai/"
+featured: false
+category:
+  - "video-generators"
+  - "text-to-video"
+  - "image-to-video"
+tags: []
+collection: "video"
+icon_url: "https://icons.duckduckgo.com/ip3/aivd.ai.ico"
+markdown: "## Overview\n\nAIVD.ai puts video, image and audio models from several companies in one workspace, among them Kling, Seedance, Veo, Wan and Hailuo. Users start from a prompt, an image or reference files, and see the credit cost before each run. Its free tools include a cost calculator, a frame extractor, and image and video to prompt.\n\nA public MCP server at `https://aivd.ai/api/mcp` lists and compares the video models and estimates costs. It does not generate videos. The site is operated by Pikbo Labs LLC.\n\n## Pricing\n\nOne-time packs start at $4.90 for 375 credits that stay valid for 365 days. Plans are prepaid and do not renew by themselves. Credits for failed runs are returned.\n\n## Links\n\n- Website: <https://aivd.ai/>\n- Pricing: <https://aivd.ai/pricing>\n"
+updated_at: "2026-12-25 08:09"
