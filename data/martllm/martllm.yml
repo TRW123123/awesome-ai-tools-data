@@ -1,0 +1,13 @@
+name: "MartLLM"
+description: "MartLLM is a hosted marketplace for AI models. More than 1,300 chat, image, video, speech and music models from independent sellers and partner providers are reached with one key and paid per call."
+source_url: "https://martllm.com/"
+featured: false
+category:
+  - "model-apis-hosting"
+  - "llm-gateways"
+tags:
+  - "api"
+collection: "models-infrastructure"
+icon_url: "https://icons.duckduckgo.com/ip3/martllm.com.ico"
+markdown: "## Overview\n\nMartLLM is a hosted marketplace for AI models, formerly called UberLLM. One key reaches more than 1,300 chat, image, video, speech and music models, and independent sellers and partner providers serve the calls. Requests use the OpenAI or Anthropic format, so an existing client works by changing the base URL.\n\n## Features\n\n- OpenAI and Anthropic request formats\n- MCP server with tools to look up, list and quote models\n- Price quote for a request before it runs\n- Spend limits per key\n- Browsing and quotes without a key\n\n## Pricing Model\n\nCalls are paid from a prepaid balance, from a $5 top-up. Adding credit costs 5.5% plus $0.50, less at higher account ranks. There is no free tier, and failed requests are not billed.\n\n## Licensing\n\nProprietary\n\n## Links\n\n- Website: <https://martllm.com/>\n- Documentation: <https://martllm.com/docs/quickstart>\n"
+updated_at: "2026-12-25 08:09"
